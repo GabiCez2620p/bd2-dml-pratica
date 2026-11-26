@@ -1,3 +1,6 @@
+DROP DATABASE IF EXISTS escola;
+CREATE DATABASE escola;
+
 USE escola;
 
 -- =========================
